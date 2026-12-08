@@ -10,7 +10,8 @@
             {
                 new Monster { Health = 100, Damage = 10 },
                 new Monster { Health = 50, Damage = 30 },
-                new Monster { Health = 200, Damage = 5 }
+                new Monster { Health = 200, Damage = 5 },
+                new Monster { Health = 100, Damage = 5 }
             };
             
             // Вариант 1 (по Health в нашем случае).
@@ -45,8 +46,8 @@
             if (other == null) return 1;
 
             // Сравнение по здоровью.
-            if (Health > other.Health) return 1;
-            if (Health < other.Health) return -1;
+            if (Health > other.Health) return 1; // 1 - мы после другого объекта.
+            if (Health < other.Health) return -1; // -1 мы перед другим объектом.
             return 0; // иначе равно.
         }
     }
